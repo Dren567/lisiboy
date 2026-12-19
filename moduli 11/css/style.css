@@ -1,10 +1,38 @@
-p{
- color:rebeccapurple;
-text-decoration: underline;
+body {
+  display: flex;
+  flex-direction: column;
+  
+
+.p1 {
+  margin-left:25%;
+  color: rebeccapurple;
+  text-decoration: underline;
 }
-body{
-    display:flex;
+
+.p1 {
+margin-top:0;  
+align-self: 
 }
-.1p{
-margin-top: 20px;
+button{
+    margin-top:20px;
+    padding:20px 100px 20px 100px;
+    border-radius:20px;
+    background-color: antiquewhite;
+    font-size:x-large;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button:hover{
+    transform: translateY(5px);
+   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.div1{
+    background-color: red;
+    margin-top:10px;
+    height:50px;
+    width: 40%;
+}
+
+.div1 p{
+    text-align: center;
 }

@@ -1,0 +1,10 @@
+p{
+ color:rebeccapurple;
+text-decoration: underline;
+}
+body{
+    display:flex;
+}
+.1p{
+margin-top: 20px;
+}
